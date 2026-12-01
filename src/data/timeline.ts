@@ -110,6 +110,7 @@ export const timeline: Entry[] = [
 		kind: 'education',
 		lane: 'phd',
 		refs: [
+			{ label: 'Thesis full text (Shodhganga)', href: 'https://shodhganga.inflibnet.ac.in/handle/10603/681902' },
 			{ label: 'Gauhati University thesis list', href: 'https://gauhati.ac.in/faculty/eeshankur-saikia-physical-science-division/' },
 			{ label: 'Prof. Bhuyan’s students', href: 'https://fac.iitg.ac.in/bhuyan/students.html' },
 		],

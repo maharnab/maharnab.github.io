@@ -65,5 +65,5 @@ export const thesis = {
 	title: 'Simulation and Reconstruction of Electromagnetic Shower and Design and Development of Readout Electronics for SiPM',
 	institution: 'Gauhati University',
 	year: 2025,
-	href: '', // PLACEHOLDER: Shodhganga / university repository link when available
+	href: 'https://shodhganga.inflibnet.ac.in/handle/10603/681902',
 };
