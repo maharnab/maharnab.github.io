@@ -39,6 +39,7 @@ export const timeline: Entry[] = [
 		project: 'mpd-ecal-data-analysis',
 		kind: 'work',
 		lane: 'jinr',
+		refs: [{ label: 'ICPPA 2026 talk', href: 'https://indico.particle.mephi.ru/event/626/contributions/6339/' }],
 	},
 	{
 		start: '2026-05',
