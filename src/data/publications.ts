@@ -87,9 +87,11 @@ export const talks: Talk[] = [
 		slides: 'https://indico.particle.mephi.ru/event/626/contributions/6339/attachments/3650/6792/ICPPA_2026_bhattacharjee.pdf',
 	},
 	{
-		event: 'MPD Collaboration Meeting',
-		date: '2023',
+		title: 'ECAL mass production',
+		event: 'XI Collaboration Meeting of the MPD Experiment at the NICA Facility, JINR',
+		date: 'Apr 2023',
 		href: 'https://indico.jinr.ru/event/3551/contributions/19548/',
+		slides: 'https://indico.jinr.ru/event/3551/contributions/19548/attachments/15122/25561/ECAL_mass_production_XI_NICA.pdf',
 	},
 	{
 		title: 'Calibration of NICA-MPD electromagnetic calorimeter modules with cosmic muons',
