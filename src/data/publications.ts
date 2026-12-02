@@ -1,4 +1,5 @@
 // Publication data. Source: INSPIRE-HEP author profile (M.Bhattacharjee.4), retrieved 2026-11-22.
+// Talks: conference Indico pages, retrieved 2026-12-02.
 
 export type Pub = {
 	authors: string;
@@ -67,3 +68,34 @@ export const thesis = {
 	year: 2025,
 	href: 'https://shodhganga.inflibnet.ac.in/handle/10603/681902',
 };
+
+export type Talk = {
+	title?: string; // omitted when not yet known; the event is shown instead
+	event: string;
+	date: string; // human-readable
+	href: string;
+	slides?: string;
+};
+
+// Newest first.
+export const talks: Talk[] = [
+	{
+		title: 'Preliminary calibration of SiPMs for the NICA-MPD electromagnetic calorimeter',
+		event: 'ICPPA 2026, 8th International Conference on Particle Physics and Astrophysics',
+		date: 'Oct 2026',
+		href: 'https://indico.particle.mephi.ru/event/626/contributions/6339/',
+		slides: 'https://indico.particle.mephi.ru/event/626/contributions/6339/attachments/3650/6792/ICPPA_2026_bhattacharjee.pdf',
+	},
+	{
+		event: 'MPD Collaboration Meeting',
+		date: '2023',
+		href: 'https://indico.jinr.ru/event/3551/contributions/19548/',
+	},
+	{
+		title: 'Calibration of NICA-MPD electromagnetic calorimeter modules with cosmic muons',
+		event: 'ICPPA 2020, 5th International Conference on Particle Physics and Astrophysics',
+		date: 'Oct 2020',
+		href: 'https://indico.particle.mephi.ru/event/35/contributions/2294/',
+		slides: 'https://indico.particle.mephi.ru/event/35/contributions/2294/attachments/1148/1858/ICPPA20_ECal_coscalb_Maharnab.pdf',
+	},
+];

@@ -1,14 +1,14 @@
 ---
 import Page from '../layouts/Page.astro';
 import { LINKS, SITE_TITLE } from '../consts';
-import { ecalPapers, thesis, type Pub } from '../data/publications';
+import { ecalPapers, talks, thesis, type Pub, type Talk } from '../data/publications';
 
 const bold = (a: string) => a.replace(/(M\. Bhattacharjee)/, '<strong>$1</strong>');
 ---
 
 <Page
 	title={`Publications | ${SITE_TITLE}`}
-	description="Papers and PhD thesis on calorimeter calibration and SiPM readout."
+	description="Papers, conference talks and PhD thesis on calorimeter calibration and SiPM readout."
 >
 	<section class="panel">
 		<h1>Publications</h1>
@@ -35,6 +35,23 @@ const bold = (a: string) => a.replace(/(M\. Bhattacharjee)/, '<strong>$1</strong
 					<span class="venue">{p.venue} ({p.year})</span>
 					{p.doi && <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">DOI</a>}
 					{p.arxiv && <a href={`https://arxiv.org/abs/${p.arxiv}`} target="_blank" rel="noreferrer">arXiv</a>}
+				</li>
+			))}
+		</ol>
+	</section>
+
+	<section class="panel">
+		<h2>Conference talks</h2>
+		<ol class="pubs">
+			{talks.map((t: Talk) => (
+				<li>
+					<span class="title">{t.title ?? t.event}</span>
+					{!t.title && import.meta.env.DEV && <div class="todo">Add the talk title (JINR Indico was unreachable).</div>}
+					<br />
+					{t.title && <span class="venue">{t.event}, </span>}
+					<span class="venue">{t.date}</span>
+					<a href={t.href} target="_blank" rel="noreferrer">Indico</a>
+					{t.slides && <a href={t.slides} target="_blank" rel="noreferrer">Slides (PDF)</a>}
 				</li>
 			))}
 		</ol>

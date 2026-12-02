@@ -12,6 +12,7 @@ skills: [Python, weighted least squares, model selection, robust statistics, Roo
 links:
   - { label: 'Paper: Phys. Part. Nucl. 55 (2024)', href: 'https://doi.org/10.1134/S1063779624700217' }
   - { label: 'Paper: Phys. Part. Nucl. Lett. 22 (2025)', href: 'https://doi.org/10.1134/S1547477125701377' }
+  - { label: 'Talk: ICPPA 2026', href: 'https://indico.particle.mephi.ru/event/626/contributions/6339/' }
 ---
 
 ## The problem
@@ -49,6 +50,6 @@ source available in the assembly hall is cosmic-ray muons.
 On the pilot sector, the share of channels within ±10% of target rose from **214 of 768** at the LED starting
 point to **760 after one correction and 764 after two**.
 
-<div class="todo">The ICPPA 2026 slides describe these as preliminary counts, before the final fit-quality audit. Confirm they can be shown publicly, or replace them with final numbers. Add how many of the 50 sectors have been equalised so far.</div>
+<div class="todo">The ICPPA 2026 slides (public on Indico) describe these as preliminary counts, before the final fit-quality audit. Replace them with final numbers when available. Add how many of the 50 sectors have been equalised so far.</div>
 
 **Transferable skills:** closed-loop optimisation on noisy measurements, model selection, robust regression, and building a tool other people run.

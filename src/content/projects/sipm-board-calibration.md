@@ -9,6 +9,9 @@ featured: true
 cover: /images/work/board_halfsector_voltage_map.png
 coverAlt: Heat map of mean board voltage across 50 calorimeter half-sectors
 skills: [C++17, Python, ROOT RNTuple, pandas, statistical fitting, GNU Parallel, data reconciliation]
+links:
+  - { label: 'Talk: ICPPA 2026', href: 'https://indico.particle.mephi.ru/event/626/contributions/6339/' }
+  - { label: 'Slides (PDF)', href: 'https://indico.particle.mephi.ru/event/626/contributions/6339/attachments/3650/6792/ICPPA_2026_bhattacharjee.pdf' }
 ---
 
 ## The problem
@@ -65,7 +68,7 @@ the full population.
 ## Result
 
 Every installed board has a validated per-channel voltage map, and the campaign statistics feed directly into
-the sector-level equalisation (next project). The work was presented at ICPPA 2026.
+the sector-level equalisation (next project). The work was presented at [ICPPA 2026](https://indico.particle.mephi.ru/event/626/contributions/6339/) ([slides](https://indico.particle.mephi.ru/event/626/contributions/6339/attachments/3650/6792/ICPPA_2026_bhattacharjee.pdf)).
 
 <div class="todo">Check the numbers above (2,752 tested = 2,400 + 352 spare; 3,877 files; 2,448-board roster) and the campaign dates (first tests Aug 2021?). Add a one-line outcome, e.g. the fraction of boards within spec or the number rejected.</div>
 
