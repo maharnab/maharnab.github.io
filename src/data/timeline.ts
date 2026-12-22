@@ -35,7 +35,7 @@ export const timeline: Entry[] = [
 		title: 'Full-time on NICA-MPD',
 		org: 'LHEP, JINR · NICA-MPD electromagnetic calorimeter',
 		short: 'Calibration, QA and data analysis for the MPD electromagnetic calorimeter.',
-		text: 'Full-time work on the NICA-MPD calorimeter since submitting my PhD thesis in October 2024, and Research Scientist since May 2026. I tested the half-sectors with cosmic rays before installation and now analyse the cosmic and beam data recorded with the calorimeter inside MPD. I write the C++ and Python software for calibration, sector equalisation, waveform quality checks and prototype live monitoring.',
+		text: 'Full-time work on the NICA-MPD calorimeter since submitting my PhD thesis in October 2024, and Research Scientist since May 2026. I tested the half-sectors with cosmic rays before installation and now analyse the cosmic and beam data recorded with the calorimeter inside MPD. I write the C++ and Python software for calibration, sector equalisation, waveform quality checks and prototype live monitoring, and contribute to the ECAL part of the MPD decoder, including a fast waveform-processing method for live monitoring.',
 		project: 'mpd-ecal-data-analysis',
 		kind: 'work',
 		lane: 'jinr',

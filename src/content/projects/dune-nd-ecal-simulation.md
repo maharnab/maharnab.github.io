@@ -53,6 +53,7 @@ performance such a design could deliver.
 ## Outcome
 
 The study became chapter 2 of my PhD thesis. The design was part of a proposal from the Indian groups in
-DUNE for the near detector. It was not chosen for the final near-detector design, so it was not built. The simulation and reconstruction code is public.
+DUNE for the near detector. It was not chosen for the final near-detector design, so it was not built. The Geant4 simulation code and basic analysis scripts are
+[on GitHub](https://github.com/maharnab/ecalSimulation).
 
 <div class="todo">Check the stated resolution (S = 6.72 ± 0.58 %, N ≈ 1.1, C ≈ 1.1 %) and the period. Before linking the code, check that the thesis results don't come from the commit where the primary energy is randomised (see ~/Projects/github/TODO.md #3).</div>

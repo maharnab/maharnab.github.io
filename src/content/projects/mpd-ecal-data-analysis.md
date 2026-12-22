@@ -1,9 +1,9 @@
 ---
 title: Calorimeter data analysis inside MPD
-summary: Decoding, quality control and calibration analysis of cosmic-ray and beam data recorded with the calorimeter installed in the MPD detector, including a faster waveform-to-digit method for the collaboration's reconstruction software.
+summary: Decoding, quality control and calibration analysis of cosmic-ray and beam data recorded with the calorimeter installed in the MPD detector, including a fast waveform-to-digit method in the MPD decoder, developed for live monitoring and as an optional method for offline analysis.
 period: 2026 – ongoing
 org: LHEP, JINR · MPD experiment
-role: "Run-level analysis of the installed calorimeter: decoding, QA and cosmic calibration pipeline; author of the fast waveform converter in the MPD decoder."
+role: "Run-level analysis of the installed calorimeter: decoding, QA and cosmic calibration pipeline; contributor to the ECAL part of the MPD decoder and author of its fast waveform converter."
 order: 2.5
 featured: true
 cover: /images/work/mpd_cosmic_basket_map.png
@@ -45,11 +45,17 @@ channels**, processed with memory that stays flat regardless of run length.
   <figcaption>Run-level QA: baseline, noise, amplitude and pulse fraction for every channel.</figcaption>
 </figure>
 
-## A faster waveform converter for MPD reconstruction
+## A fast waveform converter for the MPD decoder
 
-For the collaboration's decoding and reconstruction software, I wrote a fast method that reduces each calorimeter
-waveform to one digit: amplitude, integral, time (t50), pulse width, pedestal and tail values, a pile-up
-description and quality flags. On the same data it runs **about 3.5–3.9× faster per channel** than the existing
+I contribute to the calorimeter (ECAL) part of the
+[MPD decoder](https://git.jinr.ru/mpd-software/raw-decoder/mpd-decoder), the collaboration's public C++20 library for
+raw detector data. My main contribution is a fast method for processing live data for monitoring, which can also
+serve as an optional method for offline analysis. It is part of the released library. The
+decoder is planned for use with MPDRoot, the experiment's simulation, reconstruction and analysis framework, where a
+moving Z-score method is the offline default.
+
+The method reduces each calorimeter waveform to one digit: amplitude, integral, time (t50), pulse width, pedestal and tail values, a pile-up
+description and quality flags. In my benchmarks on the same data it runs **a few times faster** than the default
 method, and it flags pile-up (two pulses in one waveform), which matters at higher rates.
 
 <figure>
