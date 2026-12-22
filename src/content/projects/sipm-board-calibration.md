@@ -3,12 +3,12 @@ title: Calibrating 2,400 SiPM readout boards
 summary: An LED-based calibration pipeline that set the operating voltage of all 38,400 silicon photomultipliers in the NICA-MPD calorimeter, plus a population study across board types, production batches and test conditions.
 period: 2021 – 2026
 org: LHEP, JINR · NICA-MPD ECAL
-role: Designed and ran the calibration pipeline and the test campaign analysis; maintained the code from first prototype to production.
+role: Helped carry out the LED tests of the readout boards, wrote all the analysis software and analysed every test.
 order: 1
 featured: true
 cover: /images/work/board_halfsector_voltage_map.png
 coverAlt: Heat map of mean board voltage across 50 calorimeter half-sectors
-skills: [C++17, Python, ROOT RNTuple, pandas, statistical fitting, GNU Parallel, data reconciliation]
+skills: [C++17, Python, ROOT RNTuple, pandas, statistical fitting, GNU Parallel]
 links:
   - { label: 'Talk: ICPPA 2026', href: 'https://indico.particle.mephi.ru/event/626/contributions/6339/' }
   - { label: 'Slides (PDF)', href: 'https://indico.particle.mephi.ru/event/626/contributions/6339/attachments/3650/6792/ICPPA_2026_bhattacharjee.pdf' }
@@ -45,9 +45,8 @@ that all channels respond alike, and the collaboration needed evidence that ever
 
 ## Population analysis
 
-When the campaign closed in 2026, I reconciled **3,877 test files against the 2,448-board roster**. That
-meant matching inconsistent file names, resolving re-tests and identifying the installed set. I then analysed
-the full population.
+I analysed the LED tests of every board, about 2,400 boards with 38,400 channels, and compared the results across
+board types, production batches and test conditions.
 
 <div class="fig-row">
 <figure>
@@ -72,4 +71,4 @@ the sector-level equalisation (next project). The work was presented at [ICPPA 2
 
 <div class="todo">Check the numbers above (2,752 tested = 2,400 + 352 spare; 3,877 files; 2,448-board roster) and the campaign dates (first tests Aug 2021?). Add a one-line outcome, e.g. the fraction of boards within spec or the number rejected.</div>
 
-**Transferable skills:** large-scale data reconciliation, robust per-unit model fitting, statistical QA over thousands of devices, and reproducible batch pipelines.
+**Transferable skills:** robust per-unit model fitting, statistical QA over thousands of devices, and reproducible batch pipelines.

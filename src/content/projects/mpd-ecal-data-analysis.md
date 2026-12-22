@@ -25,7 +25,7 @@ times efficiently enough for reconstruction and monitoring?
 I built a run-analysis pipeline that runs from the raw DAQ files to per-half-sector reports:
 
 - **Decoding.** A C++17 decoder reads the multi-part raw files of a run through read-only memory mapping. It maps
-  every ADC channel to its detector cell using the MPD channel map, and writes one ROOT file per run, with
+  every ADC channel to its detector cell using the ECAL channel map, which I provided, and writes one ROOT file per run, with
   waveform-quality information kept for every channel.
 - **Quality control.** Baseline level and noise, pulse amplitudes and the fraction of waveforms with pulses,
   checked per channel and shown as maps in detector coordinates.

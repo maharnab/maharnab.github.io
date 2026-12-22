@@ -3,12 +3,12 @@ title: Equalising 768-channel detector sectors with cosmic muons
 summary: Iterative, model-based correction of SiPM voltages using cosmic-ray muons, which brought a 768-channel calorimeter sector from 28% to 99.5% of channels within ±10% of target response.
 period: 2023 – 2026
 org: LHEP, JINR · NICA-MPD ECAL
-role: Developed the equalisation method and analysis package; ran the pilot on assembled sectors.
+role: Developed the equalisation method and wrote the analysis programs; ran the pilot on assembled sectors.
 order: 2
 featured: true
 cover: /images/work/basket_equalisation_pilot.png
 coverAlt: Channel responses before and after equalisation
-skills: [Python, weighted least squares, model selection, robust statistics, RooFit, pytest]
+skills: [Python, weighted least squares, model selection, robust statistics, RooFit]
 links:
   - { label: 'Paper: Phys. Part. Nucl. 55 (2024)', href: 'https://doi.org/10.1134/S1063779624700217' }
   - { label: 'Paper: Phys. Part. Nucl. Lett. 22 (2025)', href: 'https://doi.org/10.1134/S1547477125701377' }
@@ -37,8 +37,7 @@ source available in the assembly hall is cosmic-ray muons.
   rejection keeps single bad runs from biasing the fit.
 - **Iterative correction.** New voltages are solved for a common target, respecting the HV-controller
   DAC limits, and written out as deployable configurations. The loop then repeats.
-- **Software.** A packaged Python tool with a CLI, about 5k lines with a pytest suite, plus validation that
-  compares runs and configurations.
+- **Software.** Python programs that calculate the voltage corrections and compare runs and configurations.
 
 ## Result
 
