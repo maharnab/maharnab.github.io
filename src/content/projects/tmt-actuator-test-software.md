@@ -16,27 +16,36 @@ links:
 needsInput: true
 ---
 
-## The problem
-
-The Thirty Meter Telescope's primary mirror is made of 492 hexagonal segments, each positioned by three
-precision actuators. India's contribution included actuators built by Indian industry. Each unit's voice-coil
-motor, off-loader motor and position encoder had to be tested against specification before shipment.
-
-## What I built
+The Thirty Meter Telescope's primary mirror has 492 segments, each positioned by three precision actuators. The first
+Indian prototypes needed a quick, repeatable check at the factory: do both motors move the unit, and does the position
+encoder follow? I wrote the software for the portable station that did this.
 
 <figure>
   <img src="/images/work/tmt_test_station.svg" alt="Actuator under test, embedded server on an ARM single-board computer, and Qt GUI client over LAN" loading="lazy" />
   <figcaption>The test-station architecture.</figcaption>
 </figure>
 
-- **Embedded server** in C on an ARM single-board computer. It drives the motors through GPIO, samples sensors
-  through the ADC, and serves test commands over TCP, using pthreads.
-- **Qt GUI client** for operators: test sequences for the encoder, off-loader (1/3/6 mm steps) and voice-coil
-  motor, live plots, and data logging over the LAN.
-- **Outcome:** used in three rounds of tests on eight prototype actuators at Avasarala Technologies, Bangalore, in
-  August 2013. Prototypes from this programme went on to further testing in the US.
-- **Credit:** named in the
-  [IIA Academic Report 2012–13, p. 71](https://www.iiap.res.in/documents/597/IIA_Annual_Report_2012-13_English.pdf#page=78)
-  for work on the TMT actuators and their test station.
+## Three versions in ten months
 
-<div class="todo">Add a photo of the test station or a GUI screenshot, and a link to the NEMA 2015 talk.</div>
+1. **Touchscreen program** (Qt-Embedded) on the station's ARM Linux board. Self-contained, but slow and hard to get
+   data out of.
+2. **PC program over a serial line**, with Windows and Linux packages and a manual. Plots appeared only after a test.
+3. **PC program over Ethernet**, talking to a C server on the board. Values are plotted live and logged automatically.
+
+Along the way I rebuilt the board's Linux kernel to repair the SPI bus that drives the voice coil.
+
+<figure>
+  <img src="/images/work/tmt_gui.png" alt="Main window with two empty plots and controls for moving the off-loader" loading="lazy" />
+  <figcaption>A development version of the third interface: encoder plot above, sensor plot below, test controls on the right.</figcaption>
+</figure>
+
+## Outcome
+
+- **Used at the factory:** three rounds of tests on eight prototype actuators at Avasarala Technologies, Bangalore, in
+  August 2013, with the earlier versions. Prototypes from this programme went on to further testing in the US.
+- **Credited** in the
+  [IIA Academic Report 2012–13, p. 71](https://www.iiap.res.in/documents/597/IIA_Annual_Report_2012-13_English.pdf#page=78).
+- **Lesson:** in 2026 I ran the old server against simulated hardware and found timing and scaling errors in the final
+  version. A 20-line stub would have caught them in 2013.
+
+<div class="todo">Add a link to the NEMA 2015 talk.</div>
