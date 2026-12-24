@@ -146,7 +146,6 @@ export const timeline: Entry[] = [
 		org: 'Institute for Plasma Research (IPR)',
 		short: 'Quadrant-photodiode control matrix for laser-beam alignment.',
 		text: 'I developed a control matrix for laser-beam alignment with a quadrant-photodiode sensor.',
-		project: 'qpd-beam-alignment',
 		kind: 'project',
 	},
 	{
