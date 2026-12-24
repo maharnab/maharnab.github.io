@@ -100,4 +100,10 @@ export const talks: Talk[] = [
 		href: 'https://indico.particle.mephi.ru/event/35/contributions/2294/',
 		slides: 'https://indico.particle.mephi.ru/event/35/contributions/2294/attachments/1148/1858/ICPPA20_ECal_coscalb_Maharnab.pdf',
 	},
+	{
+		title: 'Thirty Meter Telescope actuators’ testing and development',
+		event: 'North-East Meet of Astronomers (NEMA 2015), Tezpur University',
+		date: 'Oct 2015',
+		href: 'https://web.archive.org/web/20201031105111/https://sites.google.com/site/nematezu/academic-projects',
+	},
 ];

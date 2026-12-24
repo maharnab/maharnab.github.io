@@ -13,7 +13,6 @@ links:
   - { label: 'GUI code (GitHub)', href: 'https://github.com/maharnab/tactsof' }
   - { label: 'Server code (GitHub)', href: 'https://github.com/maharnab/tactsof-server-side' }
   - { label: 'IIA report 2012–13, credit on p. 71 (PDF)', href: 'https://www.iiap.res.in/documents/597/IIA_Annual_Report_2012-13_English.pdf#page=78' }
-needsInput: true
 ---
 
 The Thirty Meter Telescope's primary mirror has 492 segments, each positioned by three precision actuators. The first
@@ -45,7 +44,7 @@ Along the way I rebuilt the board's Linux kernel to repair the SPI bus that driv
   August 2013, with the earlier versions. Prototypes from this programme went on to further testing in the US.
 - **Credited** in the
   [IIA Academic Report 2012–13, p. 71](https://www.iiap.res.in/documents/597/IIA_Annual_Report_2012-13_English.pdf#page=78).
+- **Presented** at the North-East Meet of Astronomers, Tezpur University, October 2015
+  ([programme](https://web.archive.org/web/20201031105111/https://sites.google.com/site/nematezu/academic-projects)).
 - **Lesson:** in 2026 I ran the old server against simulated hardware and found timing and scaling errors in the final
   version. A 20-line stub would have caught them in 2013.
-
-<div class="todo">Add a link to the NEMA 2015 talk.</div>
