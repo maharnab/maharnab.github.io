@@ -55,7 +55,7 @@ export const timeline: Entry[] = [
 	{
 		start: '2025-10',
 		period: 'Oct 2025',
-		title: 'PhD defended',
+		title: 'PhD defended and awarded',
 		org: 'Gauhati University',
 		short: 'Thesis submitted Oct 2024.',
 		text: '',
