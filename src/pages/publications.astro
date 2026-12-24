@@ -1,7 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 import { LINKS, SITE_TITLE } from '../consts';
-import { ecalPapers, talks, thesis, type Pub, type Talk } from '../data/publications';
+import { ecalPapers, reports, talks, thesis, type Pub, type Talk } from '../data/publications';
 
 const bold = (a: string) => a.replace(/(M\. Bhattacharjee)/, '<strong>$1</strong>');
 ---
@@ -52,6 +52,22 @@ const bold = (a: string) => a.replace(/(M\. Bhattacharjee)/, '<strong>$1</strong
 					<span class="venue">{t.date}</span>
 					<a href={t.href} target="_blank" rel="noreferrer">Indico</a>
 					{t.slides && <a href={t.slides} target="_blank" rel="noreferrer">Slides (PDF)</a>}
+				</li>
+			))}
+		</ol>
+	</section>
+
+	<section class="panel">
+		<h2>Technical report</h2>
+		<ol class="pubs">
+			{reports.map((p: Pub) => (
+				<li>
+					<span class="title">{p.title}</span>
+					<br />
+					<span class="authors" set:html={bold(p.authors)} />
+					<br />
+					<span class="venue">{p.venue} ({p.year})</span>
+					<a href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">DOI</a>
 				</li>
 			))}
 		</ol>

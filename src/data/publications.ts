@@ -62,6 +62,18 @@ export const ecalPapers: Pub[] = [
 	},
 ];
 
+// Technical reports (not peer reviewed). The DOI covers all versions on Zenodo.
+export const reports: Pub[] = [
+	{
+		authors: 'M. Bhattacharjee',
+		title:
+			'A portable test station for prototype Thirty Meter Telescope mirror actuators: software development and functional tests, 2013–2014',
+		venue: 'Technical report, Zenodo',
+		year: 2026,
+		doi: '10.5281/zenodo.25598825',
+	},
+];
+
 export const thesis = {
 	title: 'Simulation and Reconstruction of Electromagnetic Shower and Design and Development of Readout Electronics for SiPM',
 	institution: 'Gauhati University',

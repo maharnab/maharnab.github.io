@@ -10,6 +10,7 @@ cover: /images/work/tmt_test_station.svg
 coverAlt: Diagram of the actuator test station, embedded server and GUI
 skills: [C++, Qt, embedded C, pthreads, TCP sockets, real-time plotting, hardware testing]
 links:
+  - { label: 'Full technical report (Zenodo)', href: 'https://doi.org/10.5281/zenodo.25598825' }
   - { label: 'GUI code (GitHub)', href: 'https://github.com/maharnab/tactsof' }
   - { label: 'Server code (GitHub)', href: 'https://github.com/maharnab/tactsof-server-side' }
   - { label: 'IIA report 2012–13, credit on p. 71 (PDF)', href: 'https://www.iiap.res.in/documents/597/IIA_Annual_Report_2012-13_English.pdf#page=78' }
