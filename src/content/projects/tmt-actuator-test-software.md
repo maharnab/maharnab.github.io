@@ -40,6 +40,11 @@ Along the way I rebuilt the board's Linux kernel to repair the SPI bus that driv
 
 ## Outcome
 
+<figure>
+  <img src="/images/work/tmt_testing_atl.jpg" alt="Maharnab Bhattacharjee at a computer in a factory laboratory, with the test-station electronics and an actuator in front" loading="lazy" />
+  <figcaption>Testing an actuator with my software at Avasarala Technologies, Bangalore, August 2013. The test-station board and the actuator are on the right.</figcaption>
+</figure>
+
 - **Used at the factory:** three rounds of tests on eight prototype actuators at Avasarala Technologies, Bangalore, in
   August 2013, with the earlier versions. Prototypes from this programme went on to further testing in the US.
 - **Credited** in the
