@@ -16,8 +16,9 @@ export type Entry = {
 	earlier?: string; // earlier title in the same position, shown under the title
 	// Home-page timeline: entries with the same lane are drawn as one continuous branch.
 	lane?: string;
+	minor?: boolean; // home page: shown fainter, like the activities within a degree
 	endTitle?: string; // home page: adds an end event with this title at `end`
-	startLabel?: string; // home page: date shown for the start event (default 'Mon YYYY')
+	startLabel?: string; // home page: date shown for the event (default: year, with month if the year has several events)
 	refs?: { label: string; href: string }[]; // About: independent pages that list this role
 };
 
@@ -119,6 +120,7 @@ export const timeline: Entry[] = [
 	{
 		start: '2016-09',
 		end: '2017-02',
+		startLabel: '2016–17', // began in the same month as the PhD
 		period: '2016 – 2017',
 		title: 'Junior Research Fellow, DUNE-India',
 		org: 'IIT Guwahati',
@@ -206,6 +208,17 @@ export const timeline: Entry[] = [
 		kind: 'education',
 		lane: 'bs',
 		endTitle: 'BS completed',
+	},
+	{
+		start: '2009-03',
+		period: 'Mar 2009',
+		title: 'Schooling completed (10+2)',
+		org: '',
+		short: '',
+		text: '',
+		kind: 'milestone',
+		lane: 'main',
+		minor: true,
 	},
 ];
 
